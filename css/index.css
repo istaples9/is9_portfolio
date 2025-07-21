@@ -49,12 +49,12 @@
 }
 
 .project_name {
-  font-size: 24px;
-  font-weight: bold;
+  font-size: 16px;
 }
 
 .project_title {
-  font-size: 16px;
+  font-size: 24px;
+  font-weight: bold;
 }
 
 
@@ -81,10 +81,11 @@
   }
 
   .project_name {
-    font-size: 34px;
+    font-size: 26px;
   }
 
   .project_title {
-    font-size: 26px;
+    font-size: 34px;
   }
 }
+
