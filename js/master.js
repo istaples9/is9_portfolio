@@ -40,7 +40,7 @@ var footer_html =
   '<div id="info-container" class="sub_body">' +
   '<div id="map" class="info">' +
   '<i class="fa-solid fa-location-pin fa"></i>' +
-  '<label for="map_icon" class="footer-text">Chester, VT</label>' +
+  '<label for="map_icon" class="footer-text">Enfield, NH</label>' +
   "</div>" +
   '<div id="email" class="info">' +
   '<i class="fa-solid fa-envelope fa"></i>' +
